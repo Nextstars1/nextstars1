@@ -12,7 +12,7 @@ I believe in open source. Building something and keeping the code locked up fore
 
 ## Projects
 
-**[Next-Private-Server](https://github.com/Nextstars1/Next-Private-Server)**: the server backend powering NPS.
+**[Next-Private-Server](https://github.com/Next-Private-Server/Next-Private-Server)**: the server backend powering NPS.
 
 **[Next-Lib](https://github.com/Nextstars1/Next-Lib)**: a My Singing Monsters client library built from scratch.
 
